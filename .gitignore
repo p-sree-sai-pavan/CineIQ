@@ -1,0 +1,26 @@
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+
+# Datasets
+data/
+
+# Model Caches & Checkpoints
+models/
+*.pkl
+*.pth
+*.pt
+
+# Environment Variables
+.env
+
+# MLFlow Tracking Data
+mlruns/
+mlflow.db
+
+# Python Caches
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
